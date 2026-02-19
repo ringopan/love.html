@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Heart</title>
+    <style>
+        body {
+            background-color: #0d0d0d;
+            /* 暗めの背景でメッセージを強調 */
+            color: #fff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            font-family: "Helvetica Neue", Arial, "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;
+            overflow: hidden;
+        }
+
+        .container {
+            text-align: center;
+            padding: 20px;
+        }
+
+        .message {
+            font-size: 1.5rem;
+            line-height: 2;
+            letter-spacing: 0.1em;
+            opacity: 0;
+            animation: fadeIn 2s forwards;
+        }
+
+        .heartbreak {
+            margin-top: 30px;
+            font-size: 1.2rem;
+            color: #ff4d4d;
+            opacity: 0;
+            animation: fadeIn 2s 4s forwards;
+            /* 少し遅れて表示 */
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(10px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* 儚く消える演出用のクラス */
+        .shatter {
+            animation: shatterEffect 3s 7s forwards;
+        }
+
+        @keyframes shatterEffect {
+            to {
+                opacity: 0;
+                filter: blur(10px);
+                transform: scale(1.1);
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container shatter">
+        <div class="message">
+            君の素晴らしさは心、<br>
+            愛を感じられる心。
+        </div>
+        <div class="heartbreak">
+            僕の心は打ち砕かれた
+        </div>
+    </div>
+</body>
+
+</html>
